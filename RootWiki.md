@@ -1,4 +1,4 @@
-## collapsible markdown?
+## collapsible markdown
 
 <details><summary>LOREM-IPSUM</summary>
 <p>
